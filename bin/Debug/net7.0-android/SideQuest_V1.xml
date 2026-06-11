@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>SideQuest_V1</name>
+    </assembly>
+    <members>
+        <member name="T:SideQuest_V1.Services.DefaultGamePlayer">
+            <summary>
+            Guest player — random ID and name per app session.
+            Replace with a real auth implementation when login is added.
+            </summary>
+        </member>
+    </members>
+</doc>
